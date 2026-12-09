@@ -8,6 +8,14 @@
 - 🌐 **交互式网页版（含代理省钱 / 回本计算器）**：[https://allenllii.github.io/ai-subscription-guide/](https://allenllii.github.io/ai-subscription-guide/)
 - 🛒 **自助下单 / 查库存（自动发货 + 在线售后）**：[Allen AI小铺 (`https://allenaishop.icu`)](https://allenaishop.icu)
 
+## 深度专题教程目录
+
+- [Gemini 4 / Gemini Ultra 5x & 20x 选型与避坑指南](https://allenllii.github.io/ai-subscription-guide/guides/gemini-4-ultra-guide.html)
+- [Claude Pro / Claude Max 5x & 20x 订阅对比与防风控指南](https://allenllii.github.io/ai-subscription-guide/guides/claude-pro-max-guide.html)
+- [ChatGPT Plus / Pro / Codex 额度与价格对比：成品号 vs 官方直充](https://allenllii.github.io/ai-subscription-guide/guides/chatgpt-plus-pro-codex-guide.html)
+- [谷歌邮箱（Gmail）安全登录、2FA 密钥配置与扫码验证防风控清单](https://allenllii.github.io/ai-subscription-guide/guides/gmail-2fa-security-guide.html)
+- [AI 会员代理拿货与零囤货独立分站实操指南](https://allenllii.github.io/ai-subscription-guide/guides/ai-agent-reseller-guide.html)
+
 ---
 
 ## 一、交付方式怎么选不踩坑？
