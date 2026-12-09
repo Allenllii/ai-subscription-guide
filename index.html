@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026 AI 会员选型与价格对比指南｜Gemini 4、ChatGPT Plus/Pro、Claude Max、Cursor｜Allen AI小铺</title>
+  <meta name="description" content="2026 主流 AI 会员订阅选型与避坑手册：横向对比 Gemini 4/Ultra、ChatGPT Plus/Pro/Codex、Claude Pro/Max、Cursor/Grok 三合一、可灵 AI、Canva Pro 与谷歌邮箱的交付方式与价格，附自助代理省钱计算器与 Allen AI小铺入口。" />
+  <meta name="keywords" content="Allen AI小铺,allenaishop,Gemini 4,Gemini Ultra,ChatGPT Plus,ChatGPT Pro,Codex充值,Claude Pro,Claude Max,Cursor订阅,Grok会员,可灵AI,Canva Pro,谷歌邮箱,AI会员对比,AI工具代理拿货" />
+  <link rel="canonical" href="https://allenllii.github.io/ai-subscription-guide/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="2026 AI 会员选型与价格对比指南｜Allen AI小铺" />
+  <meta property="og:description" content="对比 ChatGPT Plus/Pro、Claude Max、Gemini 4/Ultra、Cursor 三合一等交付方式与价格，支持计算代理拿货一单回本金额。" />
+  <meta property="og:url" content="https://allenllii.github.io/ai-subscription-guide/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "2026 AI 会员选型与价格对比指南 - Allen AI小铺",
+        "url": "https://allenllii.github.io/ai-subscription-guide/",
+        "inLanguage": "zh-CN"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "ChatGPT / Claude / Gemini 成品号、官方直充和 CDK 有什么区别？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "官方直充与代开直接充值到你自己的账号，适合长期留存历史对话；正规实付成品号即买即用、省去绑卡与风控门槛；CDK 卡密付款后自动发货，适合有成熟账号的自助续费用户。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "如何获取更低的 AI 会员代理拿货价并开通分销权限？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "在 Allen AI小铺（https://allenaishop.icu）注册登录后，前往钱包充值充入 ¥29.90，再进入会员等级页自助升级「代理拿货」，即可立即享受全站约省 5% 的代理拿货底价，并获赠顶级分销权限（零囤货自动发货、支持推广赚佣金或绑定独立域名开分站）。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "买哪些高客单套餐开代理可以一单回本？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "例如 Gemini Ultra 5x/20x 官方代开（零售参考价 ¥720.50，代理价 ¥687.75，单笔立省 ¥32.75）、Claude MAX 5x/20x 官方订阅（零售参考价 ¥847.00，代理价 ¥808.50，单笔立省 ¥38.50）以及 ChatGPT 200/500 美刀官方充值，单笔差价即可覆盖 ¥29.90 的代理升级费用。"
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --muted: #475569;
+      --primary: #2563eb;
+      --primary-dark: #1d4ed8;
+      --primary-soft: #eff6ff;
+      --accent: #0f766e;
+      --accent-soft: #f0fdfa;
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 24px 18px 64px; }
+    .nav {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 12px; flex-wrap: wrap; margin-bottom: 24px;
+    }
+    .brand { font-weight: 700; font-size: 18px; color: var(--text); display: flex; align-items: center; gap: 8px; }
+    .badge {
+      display: inline-block; font-size: 12px; font-weight: 600;
+      padding: 3px 10px; border-radius: 999px;
+      background: var(--primary-soft); color: var(--primary);
+    }
+    .nav-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 10px 18px; border-radius: 10px; font-weight: 600; font-size: 14px;
+      border: 1px solid transparent; cursor: pointer; transition: .15s ease;
+    }
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-primary:hover { background: var(--primary-dark); text-decoration: none; }
+    .btn-outline { background: var(--surface); color: var(--text); border-color: var(--border); }
+    .btn-outline:hover { border-color: var(--primary); color: var(--primary); text-decoration: none; }
+    .hero {
+      background: linear-gradient(135deg, #eff6ff 0%, #ffffff 55%, #f0fdfa 100%);
+      border: 1px solid #dbeafe; border-radius: 20px; padding: 34px 28px; margin-bottom: 26px;
+    }
+    .hero h1 { margin: 10px 0 12px; font-size: clamp(24px, 3.6vw, 34px); line-height: 1.3; color: #0f172a; }
+    .hero p { margin: 0 0 20px; color: var(--muted); max-width: 760px; font-size: 15px; }
+    .hero-stats {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 12px; margin-top: 22px;
+    }
+    .stat {
+      background: rgba(255,255,255,.88); border: 1px solid #dbeafe;
+      border-radius: 12px; padding: 12px 14px;
+    }
+    .stat strong { display: block; font-size: 18px; color: var(--primary-dark); }
+    .stat span { font-size: 13px; color: var(--muted); }
+    .section { margin-top: 30px; }
+    .section h2 { font-size: 21px; margin: 0 0 12px; }
+    .sub { color: var(--muted); font-size: 14px; margin: 0 0 16px; }
+    .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+    .tab {
+      padding: 7px 14px; border-radius: 999px; border: 1px solid var(--border);
+      background: var(--surface); color: var(--muted); font-size: 13px; font-weight: 600; cursor: pointer;
+    }
+    .tab.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); overflow: hidden;
+    }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; min-width: 680px; font-size: 14px; }
+    th, td { padding: 12px 14px; text-align: left; border-bottom: 1px solid #f1f5f9; }
+    th { background: #f8fafc; color: var(--muted); font-weight: 600; font-size: 13px; }
+    tr:last-child td { border-bottom: none; }
+    .price-retail { font-weight: 700; color: var(--text); }
+    .price-agent { font-weight: 700; color: var(--primary); }
+    .price-core { font-weight: 700; color: var(--accent); }
+    .pill {
+      display: inline-block; padding: 2px 8px; border-radius: 6px;
+      font-size: 12px; background: #f1f5f9; color: #334155;
+    }
+    .pill-hot { background: #fef3c7; color: #92400e; font-weight: 600; }
+    .calc-grid {
+      display: grid; grid-template-columns: 1.1fr 1fr; gap: 18px;
+      background: var(--surface); border: 1px solid #bfdbfe; border-radius: 16px; padding: 22px;
+    }
+    @media (max-width: 760px) { .calc-grid { grid-template-columns: 1fr; } }
+    .field { margin-bottom: 14px; }
+    .field label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 6px; color: #334155; }
+    .field select, .field input {
+      width: 100%; padding: 10px 12px; border: 1px solid var(--border);
+      border-radius: 10px; font-size: 14px; background: #fff;
+    }
+    .calc-box {
+      background: var(--primary-soft); border: 1px solid #bfdbfe;
+      border-radius: 12px; padding: 18px; display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .calc-row { display: flex; justify-content: space-between; padding: 6px 0; font-size: 14px; border-bottom: 1px dashed #cbd5e1; }
+    .calc-row:last-of-type { border-bottom: none; }
+    .highlight-save {
+      margin-top: 12px; padding: 12px; border-radius: 10px;
+      background: #fff; border: 1px solid #93c5fd; font-size: 14px; color: #1e3a8a;
+    }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; }
+    .info-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 18px;
+    }
+    .info-card h3 { margin: 0 0 8px; font-size: 16px; color: #1e3a8a; }
+    .info-card p { margin: 0; font-size: 14px; color: var(--muted); }
+    details {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 12px; padding: 14px 16px; margin-bottom: 10px;
+    }
+    summary { font-weight: 600; cursor: pointer; font-size: 15px; }
+    details p { margin: 10px 0 0; color: var(--muted); font-size: 14px; }
+    footer {
+      margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--border);
+      font-size: 13px; color: var(--muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="nav">
+      <div class="brand">
+        <span>Allen AI小铺 · 选型指南</span>
+        <span class="badge">2026 实时整理</span>
+      </div>
+      <div class="nav-actions">
+        <a class="btn btn-outline" href="https://allenaishop.icu/user/group/index" target="_blank" rel="noopener">¥29.9 自助开代理</a>
+        <a class="btn btn-primary" href="https://allenaishop.icu" target="_blank" rel="noopener">前往 Allen AI小铺 →</a>
+      </div>
+    </header>
+
+    <section class="hero">
+      <span class="badge">ChatGPT · Claude · Gemini 4 · Cursor · 创作工具</span>
+      <h1>2026 主流 AI 会员选型对比与防坑指南</h1>
+      <p>
+        汇总市面上最高频的 AI 订阅方案（官方直充、正规实付成品号、CDK 卡密与高权重谷歌邮箱），帮你一眼看懂交付方式、适用场景和真实参考价。普通自购透明下单；高频自用或兼职推广还可自助升级代理拿货底价。
+      </p>
+      <div class="nav-actions">
+        <a class="btn btn-primary" href="https://allenaishop.icu" target="_blank" rel="noopener">进入 Allen AI小铺查看实时库存</a>
+        <a class="btn btn-outline" href="#calculator">算算开代理能省多少钱 ↓</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>30+ 热门 SKU</strong><span>覆盖主流大模型与创作工具</span></div>
+        <div class="stat"><strong>自动发货 + 售后</strong><span>站内查单与右下角在线客服</span></div>
+        <div class="stat"><strong>¥29.9 永久代理</strong><span>拿货立省约 5% + 赠顶级分销</span></div>
+        <div class="stat"><strong>0 囤货开分站</strong><span>发链接赚佣金 / 独立域名卖货</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="catalog">
+      <h2>一、热门 AI 会员与工具参考价对比</h2>
+      <p class="sub">价格参考自 Allen AI小铺（实际价格随上游行情微调，以 <a href="https://allenaishop.icu" target="_blank" rel="noopener">allenaishop.icu</a> 实时页面为准）。普通已登录与未登录同价。</p>
+      <div class="tabs" id="catTabs">
+        <button class="tab active" data-cat="all">全部热门</button>
+        <button class="tab" data-cat="google">Google / Gemini</button>
+        <button class="tab" data-cat="openai">ChatGPT / Codex</button>
+        <button class="tab" data-cat="claude">Claude</button>
+        <button class="tab" data-cat="tools">Cursor / 创作与办公</button>
+      </div>
+      <div class="card">
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>商品名称</th>
+                <th>交付形态</th>
+                <th>零售价（普通）</th>
+                <th>代理拿货价</th>
+                <th>核心代理价</th>
+                <th>操作</th>
+              </tr>
+            </thead>
+            <tbody id="productBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="calculator">
+      <h2>二、代理拿货省钱 &amp; 回本计算器</h2>
+      <p class="sub">测算你的自购或转卖金额，看看开通 ¥29.90「代理拿货」或「核心代理」几单回本。</p>
+      <div class="calc-grid">
+        <div>
+          <div class="field">
+            <label for="presetSelect">快捷选择热门商品（按零售价自动填入）</label>
+            <select id="presetSelect"></select>
+          </div>
+          <div class="field">
+            <label for="retailInput">或手动输入你的预计单次 / 月度采购零售总额（元）</label>
+            <input id="retailInput" type="number" min="1" step="1" value="720.5" />
+          </div>
+          <div class="info-card" style="background:#f8fafc; margin-top:12px;">
+            <h3>3 步自助开通代理（立即生效）</h3>
+            <p>
+              1. 前往 <a href="https://allenaishop.icu" target="_blank" rel="noopener">allenaishop.icu</a> 注册并登录账号；<br />
+              2. 进入 <a href="https://allenaishop.icu/user/recharge/index" target="_blank" rel="noopener">钱包充值</a> 充入 ¥29.90（或核心代理 ¥199.00）；<br />
+              3. 点击顶部「开通代理」进入 <a href="https://allenaishop.icu/user/group/index" target="_blank" rel="noopener">会员等级</a> 一键升级，立刻解锁全站底价 + 顶级分销权限。
+            </p>
+          </div>
+        </div>
+        <div class="calc-box">
+          <div>
+            <div class="calc-row"><span>普通 / 未登录零售价</span><strong id="outRetail">¥720.50</strong></div>
+            <div class="calc-row"><span>代理拿货参考价（成本 +5%）</span><strong class="price-agent" id="outAgent">¥687.75</strong></div>
+            <div class="calc-row"><span>核心代理参考价（成本 +3%）</span><strong class="price-core" id="outCore">¥674.65</strong></div>
+            <div class="calc-row"><span>代理单次立省 / 利润空间</span><strong style="color:#16a34a;" id="outSaveAgent">¥32.75</strong></div>
+            <div class="calc-row"><span>核心代理单次立省 / 利润空间</span><strong style="color:#0f766e;" id="outSaveCore">¥45.85</strong></div>
+          </div>
+          <div class="highlight-save" id="outVerdict"></div>
+          <div style="margin-top:14px;">
+            <a class="btn btn-primary" style="width:100%;" href="https://allenaishop.icu/user/group/index" target="_blank" rel="noopener">立即前往 Allen AI小铺自助开通代理 →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>三、三种代理变现与省钱玩法</h2>
+      <div class="grid-3">
+        <div class="info-card">
+          <h3>1. 高频自购省钱</h3>
+          <p>如果你每月都用 GPT Plus、Claude Pro/Max、Gemini Ultra 或 Cursor，开通代理后永久按全站拿货底价自购，高客单套餐 1 单即可回本。</p>
+        </div>
+        <div class="info-card">
+          <h3>2. 转发链接赚佣金</h3>
+          <p>开通即赠顶级分销权限（未绑定其他分站），在会员中心复制专属推广链接发给朋友或社群，好友下单系统自动结算净佣金并支持提现。</p>
+        </div>
+        <div class="info-card">
+          <h3>3. 0 囤货开独立分站</h3>
+          <p>支持绑定独立域名、修改店名与公告并自定义加价率；上游全自动发货无需压货，专注推广与客户维护即可稳赚差价。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <h2>四、常见问题与避坑说明</h2>
+      <details open>
+        <summary>成品号、官方直充、CDK 卡密应该怎么选？</summary>
+        <p>需要长期保留历史对话记录、给本人老号续费的，优先选「官方直充 / 官方代开 / CDK 兑换」；不想折腾外币卡、希望付款直接上手体验新模型（如 Gemini 4）的，优先选「正规实付成品号」。</p>
+      </details>
+      <details>
+        <summary>为什么建议注册登录后再下单？</summary>
+        <p>未登录和普通注册会员享受完全一致的零售价，但登录后下单可自动保存全部订单与卡密记录，后续查单、续费与联系售后更省心；同时代理拿货价也需要在登录状态下生效。</p>
+      </details>
+      <details>
+        <summary>谷歌账号 / AI 成品号如何减少风控或扫码验证？</summary>
+        <p>建议保持相对固定的干净节点（避免短时间在多个国家/地区频繁跳 IP），拿到账号后按站内帮助中心的教程及时完善辅助邮箱与 2FA 密钥；遇异常请先联系站内右下角在线客服处理。</p>
+      </details>
+      <details>
+        <summary>代理升级后能从「代理拿货」再升「核心代理」吗？</summary>
+        <p>可以。Allen AI小铺已开启「补差价升级」，从 ¥29.90 的代理拿货升级到 ¥199.00 核心代理只需补差价，且大额跑量渠道还可联系客服申请单品一对一「客户专属价」。</p>
+      </details>
+    </section>
+
+    <footer>
+      <div>© 2026 Allen AI小铺选型指南 · 公开整理，价格与库存请以站内实时为准</div>
+      <div>
+        <a href="https://allenaishop.icu" target="_blank" rel="noopener">Allen AI小铺首页</a> ·
+        <a href="https://allenaishop.icu/user/group/index" target="_blank" rel="noopener">自助开通代理</a> ·
+        <a href="https://allenaishop.icu/user/help/index" target="_blank" rel="noopener">使用与养号教程</a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const PRODUCTS = [
+      { cat: 'google', name: 'Gemini 正规充值 Pro 1个月成品号（可用 Gemini 4）', tag: '热卖', type: '正规成品号', cost: 18 },
+      { cat: 'google', name: 'Gemini Ultra 5x / 20x 成品账号（实付非 bug 号）', tag: '旗舰', type: '实付成品号', cost: 90 },
+      { cat: 'google', name: 'Gemini Ultra 5x / 20x 官方代开通', tag: '1单回本', type: '官方代开', cost: 655 },
+      { cat: 'google', name: '超高权重谷歌邮箱（适合个人长期使用）', tag: '常用', type: '老邮账号', cost: 16 },
+      { cat: 'google', name: '注册满 7 天 iOS/PC 全新谷歌个人邮箱', tag: '入门', type: '全新个邮', cost: 8.5 },
+      { cat: 'openai', name: 'ChatGPT Plus 1个月成品账号（质保全程订阅和封号）', tag: '高性价比', type: '成品账号', cost: 61 },
+      { cat: 'openai', name: 'ChatGPT Plus 官方直充月卡（质保 30 天）', tag: '热卖', type: '官方直充', cost: 109 },
+      { cat: 'openai', name: 'ChatGPT Codex 点数充值（卡密自助）', tag: '开发者', type: 'CDK 自助', cost: 80 },
+      { cat: 'openai', name: 'ChatGPT 5X 100美刀 官方充值', tag: '1单回本', type: '官方充值', cost: 590 },
+      { cat: 'openai', name: 'ChatGPT 200美刀 官方充值', tag: '1单回本', type: '官方充值', cost: 980 },
+      { cat: 'claude', name: 'Claude Pro 官方直充月卡', tag: '热卖', type: '官方直充', cost: 134 },
+      { cat: 'claude', name: 'Claude MAX 5x / 20x iOS 官方订阅（CDK 自动充值）', tag: '1单回本', type: 'CDK 官方订阅', cost: 770 },
+      { cat: 'tools', name: 'Grok · X · Cursor 三合一 Plus 月卡', tag: '三合一', type: '订阅月卡', cost: 56 },
+      { cat: 'tools', name: 'Grok · X · Cursor 三合一 Premium 月卡', tag: '编程', type: '订阅月卡', cost: 230 },
+      { cat: 'tools', name: 'Canva Pro 年费会员代开通（质保 1 年）', tag: '设计', type: '官方代开', cost: 60 },
+      { cat: 'tools', name: 'CapCut 国际剪映 Pro 1个月账号', tag: '剪辑', type: '成品账号', cost: 16 },
+      { cat: 'tools', name: 'YouTube Premium 月费 CDK', tag: '影音', type: 'CDK 兑换', cost: 45 },
+      { cat: 'tools', name: 'Microsoft Office 365 Plus 12个月成品号', tag: '办公', type: '年卡成品', cost: 10 }
+    ];
+
+    const fmt = n => '¥' + n.toFixed(2);
+    const tbody = document.getElementById('productBody');
+    const preset = document.getElementById('presetSelect');
+    const retailInput = document.getElementById('retailInput');
+
+    function renderTable(filter) {
+      const list = filter === 'all' ? PRODUCTS : PRODUCTS.filter(p => p.cat === filter);
+      tbody.innerHTML = list.map(p => {
+        const retail = p.cost * 1.10;
+        const agent = p.cost * 1.05;
+        const core = p.cost * 1.03;
+        return `<tr>
+          <td><strong>${p.name}</strong> <span class="pill ${p.tag === '1单回本' ? 'pill-hot' : ''}">${p.tag}</span></td>
+          <td><span class="pill">${p.type}</span></td>
+          <td class="price-retail">${fmt(retail)}</td>
+          <td class="price-agent">${fmt(agent)}</td>
+          <td class="price-core">${fmt(core)}</td>
+          <td><a href="https://allenaishop.icu" target="_blank" rel="noopener">去查实时价 →</a></td>
+        </tr>`;
+      }).join('');
+    }
+
+    function initPresets() {
+      preset.innerHTML = PRODUCTS.map((p, idx) =>
+        `<option value="${(p.cost * 1.10).toFixed(2)}" ${p.cost === 655 ? 'selected' : ''}>${p.name}（零售约 ${fmt(p.cost * 1.10)}）</option>`
+      ).join('');
+      preset.addEventListener('change', () => {
+        retailInput.value = preset.value;
+        updateCalc();
+      });
+    }
+
+    function updateCalc() {
+      const retail = Math.max(0, parseFloat(retailInput.value) || 0);
+      const baseCost = retail / 1.10;
+      const agent = baseCost * 1.05;
+      const core = baseCost * 1.03;
+      const saveAgent = retail - agent;
+      const saveCore = retail - core;
+      document.getElementById('outRetail').textContent = fmt(retail);
+      document.getElementById('outAgent').textContent = fmt(agent);
+      document.getElementById('outCore').textContent = fmt(core);
+      document.getElementById('outSaveAgent').textContent = fmt(saveAgent);
+      document.getElementById('outSaveCore').textContent = fmt(saveCore);
+      const ordersToBreakEven = saveAgent > 0 ? Math.ceil(29.9 / saveAgent) : 0;
+      const verdict = document.getElementById('outVerdict');
+      if (saveAgent >= 29.9) {
+        verdict.innerHTML = `🎉 <strong>1 单直接回本！</strong>本笔下单即可省下 <strong>${fmt(saveAgent)}</strong>，直接覆盖 ¥29.90 的代理拿货开通费，后续全站永久按底价拿货。`;
+      } else if (saveAgent > 0) {
+        verdict.innerHTML = `💡 本笔立省 <strong>${fmt(saveAgent)}</strong>，按同档金额累计约 <strong>${ordersToBreakEven} 单</strong> 即可回本 ¥29.90 代理开通费；顺手分享推广链接还能额外赚佣金。`;
+      } else {
+        verdict.textContent = '请输入大于 0 的金额查看代理省钱测算。';
+      }
+    }
+
+    document.getElementById('catTabs').addEventListener('click', e => {
+      if (!e.target.classList.contains('tab')) return;
+      document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+      e.target.classList.add('active');
+      renderTable(e.target.dataset.cat);
+    });
+    retailInput.addEventListener('input', updateCalc);
+
+    renderTable('all');
+    initPresets();
+    updateCalc();
+  </script>
+</body>
+</html>
